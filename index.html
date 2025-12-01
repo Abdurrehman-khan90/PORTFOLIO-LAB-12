@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdur-Rehman Khan Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: #f0f8ff;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      color: #1e3c72;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .about p, .education p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .skill {
+      background: #2a5298;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .skill:hover {
+      transform: scale(1.1);
+      background: #1e3c72;
+    }
+
+    .contact-info {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .contact-info p {
+      font-size: 1.1rem;
+      margin: 5px 0;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    form button {
+      padding: 12px;
+      background: #777f8e;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background: #808a9c;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #8893a8;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="WhatsApp Image 2025-11-18 at 11.41.40_fa101670.jpg" alt="Abdur-Rehman Khan">
+    <h1>Abdur-Rehman Khan</h1>
+    <p>Web Developer | Game Developer | Freelancer</p>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>Hello! I am Abdur-Rehman Khan, a passionate Web Developer and Game Developer. I love freelancing and building creative projects. My interests include Hardware Education, Snooker, and Planting. My goal is to become the best Software Engineer.</p>
+  </section>
+
+  <section class="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">Web Development</div>
+      <div class="skill">Game Development</div>
+      <div class="skill">Freelancing</div>
+      <div class="skill">Problem Solving</div>
+      <div class="skill">Teamwork</div>
+    </div>
+  </section>
+
+  <section class="education">
+    <h2>Education</h2>
+    <p>BS in Software Engineering</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <p>📞 03355741273</p>
+      <p>📧 rehman400219@gmail.com</p>
+      <p>📍 Mohallah Bilal Masjid Serai Saleh, Haripur</p>
+    </div>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 Abdur-Rehman Khan | All Rights Reserved
+  </footer>
+
+</body>
+</html>
